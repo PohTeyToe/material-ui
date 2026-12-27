@@ -36,7 +36,7 @@ jobs:
       - run: pnpm install
       - run: pnpm release:build
       - name: Publish packages to pkg.pr.new
-        uses: mui/mui-public/.github/actions/ci-publish@083f25ce7d1623795ef40ba8a43c63cff02d0f59 # master
+        uses: mui/mui-public/.github/actions/ci-publish@4a2ff4cc4f91e0c120e6f89f08cb3f1582ff6d00 # master
 
   # Tests dev-only scripts across all supported dev environments
   test-dev:
@@ -116,7 +116,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Prepare for publishing
-        uses: mui/mui-public/.github/actions/publish-prepare@083f25ce7d1623795ef40ba8a43c63cff02d0f59 # master
+        uses: mui/mui-public/.github/actions/publish-prepare@4a2ff4cc4f91e0c120e6f89f08cb3f1582ff6d00 # master
         with:
           node-version: '22.24.0'
       - name: Dry run npm publishing

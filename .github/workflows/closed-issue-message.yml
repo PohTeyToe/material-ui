@@ -11,7 +11,7 @@ jobs:
   add-comment:
     name: Add closing message
     if: github.event.issue.state_reason == 'completed'
-    uses: mui/mui-public/.github/workflows/issues_add-closing-message.yml@083f25ce7d1623795ef40ba8a43c63cff02d0f59 # master
+    uses: mui/mui-public/.github/workflows/issues_add-closing-message.yml@4a2ff4cc4f91e0c120e6f89f08cb3f1582ff6d00 # master
     permissions:
       contents: read
       issues: write
