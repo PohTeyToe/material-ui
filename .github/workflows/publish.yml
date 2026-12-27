@@ -49,7 +49,7 @@ jobs:
       - name: Prepare for publishing
         uses: mui/mui-public/.github/actions/publish-prepare@083f25ce7d1623795ef40ba8a43c63cff02d0f59 # master
         with:
-          node-version: '22.24.0'
+          node-version: '24.24.0'
       - name: Publish packages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -72,7 +72,7 @@ jobs:
       - name: Prepare for publishing
         uses: mui/mui-public/.github/actions/publish-prepare@083f25ce7d1623795ef40ba8a43c63cff02d0f59 # master
         with:
-          node-version: '22.24.0'
+          node-version: '24.24.0'
       - name: Publish packages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
